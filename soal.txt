@@ -1,0 +1,60 @@
+Apa kepanjangan dari CPU?
+A. Central Processing Unit
+B. Computer Personal Unit
+C. Central Program Utility
+D. Control Processing User
+A
+Apa fungsi utama RAM pada komputer?
+A. Menyimpan data secara permanen
+B. Menyimpan data sementara saat komputer berjalan
+C. Menghubungkan komputer ke internet
+D. Mencetak dokumen
+B
+Manakah yang termasuk perangkat input?
+A. Monitor
+B. Printer
+C. Keyboard
+D. Speaker
+C
+Apa fungsi dari sistem operasi?
+A. Mengatur dan mengelola sumber daya komputer
+B. Membuat komputer menjadi lebih berat
+C. Menghapus seluruh program
+D. Mengubah perangkat keras menjadi perangkat lunak
+A
+Bahasa C++ termasuk jenis bahasa pemrograman apa?
+A. Bahasa mesin
+B. Bahasa tingkat tinggi
+C. Bahasa isyarat
+D. Bahasa alami
+B
+Perintah untuk menampilkan keluaran ke layar dalam C++ adalah?
+A. cin
+B. cout
+C. getline
+D. return
+B
+Tipe data yang digunakan untuk menyimpan bilangan bulat adalah?
+A. float
+B. char
+C. int
+D. string
+C
+Struktur percabangan dalam C++ menggunakan perintah?
+A. if
+B. for
+C. while
+D. break
+A
+Perulangan yang akan terus berjalan selama kondisi bernilai benar adalah?
+A. if
+B. switch
+C. while
+D. return
+C
+Apa fungsi dari array dalam pemrograman?
+A. Menyimpan banyak data dengan tipe yang sama dalam satu variabel
+B. Menghapus seluruh fungsi
+C. Menghentikan program
+D. Menampilkan gambar
+A
