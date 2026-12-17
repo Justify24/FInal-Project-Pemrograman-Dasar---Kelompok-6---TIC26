@@ -2,7 +2,6 @@
 #include <fstream>
 using namespace std;
 
-// STRUCT
 struct Soal {
     string pertanyaan, pilihan[4];
     char kunci;
@@ -13,14 +12,12 @@ struct Peserta {
     int nilai;
 };
 
-// ARRAY GLOBAL
 Soal daftarSoal[10];
 Peserta dataNilai[100];
 
 int jumlahSoal = 10;
 int jumlahPeserta = 0;
 
-// MEMBACA FILE SOAL
 void bacaSoal() {
     ifstream file("soal.txt");
 
@@ -44,14 +41,12 @@ void bacaSoal() {
     cout << "Soal berhasil dimuat!\n";
 }
 
-// REKURSI
 int hitungBenar(int jawaban[], int jumlah, int index) {
     if (index == jumlah) return 0;
 
     return jawaban[index] + hitungBenar(jawaban, jumlah, index + 1);
 }
 
-// MENU PESERTA
 void mulaiKuis() {
     if (jumlahSoal == 0) {
         cout << "Soal belum tersedia!\n";
@@ -110,7 +105,6 @@ void mulaiKuis() {
     }
 }
 
-// TAMBAH DATA
 void tambahData(Peserta *p, int &jumlah) {
     if (jumlah >= 100) {
         cout << "Data penuh!\n";
@@ -133,7 +127,6 @@ void tambahData(Peserta *p, int &jumlah) {
     cout << "Data berhasil ditambahkan!\n";
 }
 
-// LIHAT DATA
 void lihatData(Peserta *p, int jumlah) {
     if (jumlah == 0) {
         cout << "Belum ada data!\n";
@@ -148,7 +141,6 @@ void lihatData(Peserta *p, int jumlah) {
     }
 }
 
-// UBAH DATA
 void ubahData(Peserta *p, int jumlah) {
     string cariNIM;
 
@@ -181,7 +173,6 @@ void ubahData(Peserta *p, int jumlah) {
     cout << "Data tidak ditemukan!\n";
 }
 
-// HAPUS DATA
 void hapusData(Peserta *p, int &jumlah) {
     string cariNIM;
 
@@ -202,12 +193,11 @@ void hapusData(Peserta *p, int &jumlah) {
     cout << "Data tidak ditemukan!\n";
 }
 
-// MENU ADMIN
 void menuAdmin() {
     int pilih;
 
     do {
-        cout << "\n===== MENU ADMIN =====\n";
+        cout << "\n MENU ADMIN \n";
         cout << "1. Tambah Data Nilai\n";
         cout << "2. Lihat Data Nilai\n";
         cout << "3. Ubah Data Nilai\n";
@@ -228,13 +218,12 @@ void menuAdmin() {
     } while (pilih != 5);
 }
 
-// MAIN
 int main() {
     int pilih;
     bacaSoal();
 
     do {
-        cout << "\n===== SISTEM KUIS C++ =====\n";
+        cout << "\n SISTEM KUIS C++ \n";
         cout << "1. Menu Peserta\n";
         cout << "2. Menu Admin\n";
         cout << "3. Keluar\n";
